@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-gradient-to-br from-slate-900 to-slate-700 text-white m-0 p-0 font-sans;
+}
